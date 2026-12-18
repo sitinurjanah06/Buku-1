@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Book Plagiarisme - Siti Nurjanah</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Page Flip Library -->
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.min.js"></script>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #102a43, #243b55);
+      font-family: Georgia, serif;
+      min-height: 100vh;
+      color: #fff;
+    }
+
+    .header {
+      text-align: center;
+      padding: 25px 10px;
+    }
+
+    .header h1 {
+      font-weight: bold;
+      color: #f7d794;
+    }
+
+    #book {
+      margin: auto;
+    }
+
+    .page {
+      background: #fffdf5;
+      color: #333;
+      padding: 35px;
+      border: 1px solid #ddd;
+      overflow: hidden;
+    }
+
+    .page h2 {
+      color: #174a6e;
+      font-weight: bold;
+      border-bottom: 2px solid #d6a84f;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    .page p, .page li {
+      font-size: 15px;
+      line-height: 1.8;
+      text-align: justify;
+    }
+
+    .cover {
+      background: linear-gradient(145deg, #123c56, #1c6b72);
+      color: white;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .cover h2 {
+      color: #f7d794;
+      font-size: 30px;
+      border: none;
+    }
+
+    .cover p {
+      text-align: center;
+    }
+
+    .page-number {
+      position: absolute;
+      bottom: 12px;
+      right: 20px;
+      color: #888;
+      font-size: 12px;
+    }
+
+    .controls {
+      text-align: center;
+      margin: 25px 0;
+    }
+
+    .controls button {
+      margin: 5px;
+      padding: 10px 25px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #f7d794;
+      border-top: 1px solid #ffffff30;
+      margin-top: 25px;
+    }
+
+    @media(max-width: 600px) {
+      .page {
+        padding: 20px;
+      }
+
+      .page p, .page li {
+        font-size: 12px;
+        line-height: 1.6;
+      }
+
+      .cover h2 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>E-BOOK DIGITAL</h1>
+  <p>Belajar Memahami Plagiarisme dan Kejujuran Akademik</p>
+</div>
+
+<div id="book">
+
+  <!-- HALAMAN 1: COVER -->
+  <div class="page cover">
+    <h2>PLAGIARISME</h2>
+    <h4>Memahami, Mencegah, dan Membangun Budaya Kejujuran Akademik di Era Digital</h4>
+    <br><br>
+    <p><b>Disusun oleh:</b></p>
+    <h3>SITI NURJANAH</h3>
+    <p>E-Book Literasi Digital</p>
+  </div>
+
+  <!-- HALAMAN 2 -->
+  <div class="page">
+    <h2>KATA PENGANTAR</h2>
+    <p>
+      Puji syukur ke hadirat Tuhan Yang Maha Esa karena atas rahmat
+      dan karunia-Nya, e-book yang berjudul "Plagiarisme: Memahami,
+      Mencegah, dan Membangun Budaya Kejujuran Akademik di Era Digital"
+      dapat disusun.
+    </p>
+    <p>
+      E-book ini dibuat untuk memberikan pemahaman kepada pembaca
+      mengenai pentingnya kejujuran dalam dunia pendidikan, khususnya
+      dalam kegiatan menulis karya ilmiah, tugas kuliah, buku, dan jurnal.
+    </p>
+    <p>
+      Penulis berharap e-book ini dapat menjadi sumber pengetahuan
+      serta meningkatkan kesadaran untuk menghargai karya orang lain.
+    </p>
+    <br>
+    <p>Penulis,</p>
+    <b>Siti Nurjanah</b>
+    <span class="page-number">1</span>
+  </div>
+
+  <!-- HALAMAN 3 -->
+  <div class="page">
+    <h2>DAFTAR ISI</h2>
+    <ol>
+      <li>Kata Pengantar</li>
+      <li>Pengertian Plagiarisme</li>
+      <li>Jenis-Jenis Plagiarisme</li>
+      <li>Penyebab Terjadinya Plagiarisme</li>
+      <li>Dampak Plagiarisme</li>
+      <li>Cara Mencegah Plagiarisme</li>
+      <li>Kesimpulan</li>
+      <li>Daftar Pustaka</li>
+    </ol>
+    <hr>
+    <h2>TUJUAN E-BOOK</h2>
+    <p>
+      E-book ini bertujuan meningkatkan pemahaman tentang plagiarisme,
+      membangun sikap jujur, serta mengembangkan kemampuan menulis
+      dengan tetap menghargai sumber informasi.
+    </p>
+    <span class="page-number">2</span>
+  </div>
+
+  <!-- HALAMAN 4 -->
+  <div class="page">
+    <h2>BAB I: PENGERTIAN PLAGIARISME</h2>
+    <p>
+      Plagiarisme adalah tindakan mengambil atau menggunakan ide,
+      tulisan, pendapat, maupun karya orang lain tanpa memberikan
+      pengakuan atau mencantumkan sumber yang semestinya.
+    </p>
+    <p>
+      Plagiarisme dapat terjadi dalam berbagai bentuk, seperti
+      menyalin tulisan dari internet, menggunakan karya orang lain,
+      atau mengambil gagasan tanpa menyebutkan penciptanya.
+    </p>
+    <h2>MENGAPA PLAGIARISME DILARANG?</h2>
+    <p>
+      Plagiarisme melanggar prinsip kejujuran akademik dan dapat
+      merugikan pencipta karya asli. Dalam dunia pendidikan,
+      tindakan ini juga menghambat perkembangan kemampuan berpikir
+      kritis dan kreativitas mahasiswa.
+    </p>
+    <span class="page-number">3</span>
+  </div>
+
+  <!-- HALAMAN 5 -->
+  <div class="page">
+    <h2>BAB II: JENIS-JENIS PLAGIARISME</h2>
+    <p><b>1. Plagiarisme Langsung</b></p>
+    <p>
+      Mengambil tulisan orang lain secara langsung tanpa mencantumkan
+      sumber atau tanda kutipan.
+    </p>
+
+    <p><b>2. Plagiarisme Tidak Langsung</b></p>
+    <p>
+      Mengubah beberapa kata dari tulisan orang lain tetapi tetap
+      menggunakan gagasannya tanpa memberikan sumber.
+    </p>
+
+    <p><b>3. Plagiarisme Diri Sendiri</b></p>
+    <p>
+      Menggunakan kembali karya yang pernah diterbitkan tanpa
+      memberikan keterangan yang sesuai.
+    </p>
+
+    <p><b>4. Plagiarisme Sumber</b></p>
+    <p>
+      Menggunakan referensi atau gagasan orang lain tanpa
+      mencantumkan identitas sumber aslinya.
+    </p>
+    <span class="page-number">4</span>
+  </div>
+
+  <!-- HALAMAN 6 -->
+  <div class="page">
+    <h2>BAB III: PENYEBAB DAN DAMPAK</h2>
+    <h5>Penyebab Plagiarisme</h5>
+    <ul>
+      <li>Kurangnya pemahaman tentang cara mengutip.</li>
+      <li>Tekanan menyelesaikan tugas dalam waktu singkat.</li>
+      <li>Malas melakukan penelitian sendiri.</li>
+      <li>Penyalahgunaan teknologi dan internet.</li>
+      <li>Kurangnya kesadaran tentang etika akademik.</li>
+    </ul>
+
+    <h5>Dampak Plagiarisme</h5>
+    <ul>
+      <li>Menurunkan kualitas pendidikan.</li>
+      <li>Merusak reputasi akademik.</li>
+      <li>Mengurangi kreativitas dan kemampuan berpikir.</li>
+      <li>Menimbulkan sanksi akademik.</li>
+      <li>Melanggar hak dan penghargaan terhadap pencipta karya.</li>
+    </ul>
+    <span class="page-number">5</span>
+  </div>
+
+  <!-- HALAMAN 7 -->
+  <div class="page">
+    <h2>BAB IV: CARA MENCEGAH PLAGIARISME</h2>
+    <ol>
+      <li>Selalu mencantumkan sumber referensi.</li>
+      <li>Menggunakan kutipan langsung dengan benar.</li>
+      <li>Melakukan parafrasa menggunakan pemahaman sendiri.</li>
+      <li>Membuat daftar pustaka.</li>
+      <li>Menggunakan aplikasi pemeriksa kemiripan tulisan secara bijak.</li>
+      <li>Mengembangkan ide dan pemikiran sendiri.</li>
+    </ol>
+
+    <h2>KESIMPULAN</h2>
+    <p>
+      Plagiarisme merupakan tindakan yang harus dihindari dalam dunia
+      pendidikan maupun kehidupan akademik. Kejujuran, tanggung jawab,
+      dan penghargaan terhadap karya orang lain merupakan nilai penting
+      dalam menghasilkan karya yang berkualitas.
+    </p>
+    <p>
+      Mari membangun budaya akademik yang jujur, kreatif, dan bertanggung jawab.
+    </p>
+    <span class="page-number">6</span>
+  </div>
+
+  <!-- HALAMAN 8: PENUTUP -->
+  <div class="page cover">
+    <h2>TERIMA KASIH</h2>
+    <p>
+      "Kejujuran adalah fondasi utama dalam membangun ilmu pengetahuan."
+    </p>
+    <br>
+    <h3>SITI NURJANAH</h3>
+    <p>Literasi Digital dan Budaya Akademik</p>
+    <p>2026</p>
+  </div>
+
+</div>
+
+<!-- TOMBOL NAVIGASI -->
+<div class="controls">
+  <button class="btn btn-warning" onclick="prevPage()">
+    ◀ Sebelumnya
+  </button>
+
+  <button class="btn btn-light" onclick="nextPage()">
+    Selanjutnya ▶
+  </button>
+</div>
+
+<footer>
+  <p>© 2026 | Dibuat oleh <b>Siti Nurjanah</b></p>
+  <p>E-Book Digital - Plagiarisme</p>
+</footer>
+
+<script>
+  const book = new St.PageFlip(
+    document.getElementById("book"),
+    {
+      width: 400,
+      height: 550,
+      size: "stretch",
+      minWidth: 280,
+      maxWidth: 600,
+      minHeight: 350,
+      maxHeight: 800,
+      showCover: true,
+      mobileScrollSupport: false,
+      flippingTime: 800
+    }
+  );
+
+  book.loadFromHTML(
+    document.querySelectorAll("#book .page")
+  );
+
+  function nextPage() {
+    book.flipNext();
+  }
+
+  function prevPage() {
+    book.flipPrev();
+  }
+</script>
+
+</body>
+</html>
